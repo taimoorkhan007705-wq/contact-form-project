@@ -1,0 +1,27 @@
+.Navigation {
+  height: 60px;
+  background-color: #ffffff;
+  display: flex;
+  align-items: center;
+  position: relative;
+}
+
+.Navigation ul {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.Navigation ul li {
+  cursor: pointer;
+  font-weight: 500;
+  color: #333333;
+  transition: color 0.3s ease; 
+}
+
+.Navigation ul li:hover{
+    color: #4800ff;
+}
